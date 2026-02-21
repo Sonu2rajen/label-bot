@@ -1,4 +1,4 @@
-📦 LabelBot — Automated Label Generation System
+## 📦 LabelBot — Automated Label Generation System ##
 🚀 Overview
 
 LabelBot is a fully automated Windows-based label generation system that:
