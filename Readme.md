@@ -24,31 +24,8 @@ Designed for non-technical users via executable distribution.
 
 ### 🏗 System Architecture ###
 
-Excel Input
-    ↓
-Data Validation (excel_reader.py)
-    ↓
-Word Mail Merge Automation (word_com_filler.py)
-    ↓
-Barcode Generation (barcode_generator.py)
-    ↓
-DOCX + PDF Output
-📁 Project Structure
-label-bot/
-│
-├── src/
-│   ├── main.py
-│   ├── excel_reader.py
-│   ├── word_com_filler.py
-│   ├── barcode_generator.py
-│
-├── template/
-│   └── Zepto.docx
-│
-├── requirements.txt
-├── README.md
-├── .gitignore
-📋 Excel Requirements
+<img width="281" height="410" alt="image" src="https://github.com/user-attachments/assets/23c8e35b-e93a-449b-8506-8f847ebe8461" />
+
 
 ### Required Columns: ###
 
@@ -129,3 +106,17 @@ Pandas
 Win32 COM Automation
 MS Word Mail Merge
 Barcode Automation
+
+### Screenshots ###
+
+#### --Terminal Run-- ####
+
+<img width="533" height="212" alt="image" src="https://github.com/user-attachments/assets/2c2887cc-d57d-4b45-a52b-a672c9c45334" />
+
+#### --PDF output generated-- ####
+
+<img width="537" height="757" alt="image" src="https://github.com/user-attachments/assets/497f72cc-6b4c-4b6c-9300-56347ceac8e9" />
+
+#### --Word output generated-- ####
+
+<img width="471" height="623" alt="image" src="https://github.com/user-attachments/assets/37da9871-4d3d-41ac-a35e-f2da2ace5c44" />
